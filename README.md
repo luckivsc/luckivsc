@@ -1,45 +1,91 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=080817&height=25"/>
+<!-- TOP DECORATION -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05051B,30:10106B,65:2929C9,100:7777FF&height=150&section=header"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=11&duration=4000&pause=1500&color=7777FF&center=true&vCenter=true&width=400&lines=welcome+to+my+dimension...;you+are+connected.;stay+in+the+wired."/>
+<img src="https://readme-typing-svg.demolab.com?font=MS+Gothic&size=12&duration=3000&pause=1200&color=7777FF&center=true&vCenter=true&width=380&lines=welcome+to+my+homepage+%E2%98%86;best+viewed+in+the+digital+world;you+are+connected..."/>
 
 <br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=10106B&height=2&width=500"/>
+
+<br>
 
 # 𝓵𝓾𝓬𝓴𝓲𝓿𝓼𝓬
 
-<sub>✧ DIGITAL WORLD // UNKNOWN DIMENSION ✧</sub>
+<sup>✧ PERSONAL HOMEPAGE ✧ INTERNET EXPLORER ERA ✧</sup>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=292980&height=1&width=500"/>
-
-<br>
-
-<img width="430" src="https://github-readme-stats.vercel.app/api?username=luckivsc&hide_title=true&hide_border=true&bg_color=080817&text_color=7777CC&show_icons=false&include_all_commits=true"/>
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,git,github&theme=dark"/>
+<img src="https://img.shields.io/badge/☆_WELCOME-TO_MY_WORLD-10106B?style=for-the-badge&labelColor=080817&color=2929A8"/>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=292980&height=1&width=500"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,git,github,vscode&theme=dark"/>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=10106B&height=2"/>
 
 <br>
+
+<table border="0" width="90%">
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/ABOUT_ME-7777FF?style=flat-square&labelColor=080817"/>
+
+<br><br>
 
 <sub>
-☆ lost somewhere between reality and the internet ☆
+PROGRAMMING STUDENT<br>
+TECHNOLOGY · CREATIVITY · DIGITAL WORLD<br>
+ALWAYS EXPLORING SOMETHING NEW
 </sub>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=10&duration=5000&pause=2000&color=5555AA&center=true&vCenter=true&width=350&lines=there+is+no+escape+from+the+wired.;see+you+on+the+other+side..."/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-2929A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/LOCATION-THE_INTERNET-2929A8?style=flat-square"/>
+
+</td>
+</tr>
+</table>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=080817&height=25"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=10106B&height=2"/>
+
+<br>
+
+<sup>✦ &nbsp; DIGITAL DREAMS &nbsp; ✦ &nbsp; PIXEL MEMORIES &nbsp; ✦</sup>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/WWW-001010?style=for-the-badge&logo=internet-explorer&logoColor=7777FF"/>
+<img src="https://img.shields.io/badge/HTML-001010?style=for-the-badge&logo=html5&logoColor=7777FF"/>
+<img src="https://img.shields.io/badge/GITHUB-001010?style=for-the-badge&logo=github&logoColor=7777FF"/>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=10106B&height=2"/>
+
+<br>
+
+<sub>
+THANK YOU FOR VISITING ♡<br>
+SEE YOU IN ANOTHER DIMENSION...
+</sub>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=10&duration=4000&pause=1500&color=5555BB&center=true&vCenter=true&width=300&lines=END+OF+TRANSMISSION...;SIGNING+OFF+%E2%98%86"/>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7777FF,40:2929C9,75:10106B,100:05051B&height=100&section=footer"/>
 
 </div>
