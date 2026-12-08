@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="perfil.png" width="100%" />
+  <img src="perfi.png" width="100%" />
 </div>
