@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:111B64,75:2525B8,100:5D5DFF&height=180&section=header&text=luckivsc&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=connecting%20to%20the%20wired...&descSize=13&descAlignY=60"/>
@@ -128,4 +128,4 @@ Personal repository and development experiments.
 <sub>WELCOME TO THE WIRED.  //  END OF TRANSMISSION.</sub>
 
 </div>
-```
+
