@@ -1,131 +1,87 @@
-html
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:111B64,75:2525B8,100:5D5DFF&height=180&section=header&text=luckivsc&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=connecting%20to%20the%20wired...&descSize=13&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050510,30:10105A,65:2525A8,100:080820&height=220&section=header&text=luckivsc&fontSize=65&fontColor=E6E6FF&fontAlignY=45&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=7777FF&center=true&vCenter=true&width=450&lines=Welcome+to+my+digital+space.;Searching+for+new+possibilities...;There+is+no+real+world+without+the+digital." />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=13&duration=3500&pause=1200&color=7777FF&center=true&vCenter=true&width=450&lines=welcome+to+my+little+world...;loading+memories...;are+you+connected%3F;let's+explore+the+wired." />
+
+<br><br>
+
+<img src="https://media.giphy.com/media/Dh5q0sShxgp13DwrvG/giphy.gif" width="340"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/✦-THE%20WIRED-10105A?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-171747?style=flat-square"/>
+<img src="https://img.shields.io/badge/REALITY-UNKNOWN-10105A?style=flat-square"/>
 
 <br>
 
-<img src="https://i.imgur.com/8MUPG0F.gif" width="280">
+<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10105A,50:3535B8,100:10105A&height=1"/>
 
 <br>
 
-[ PROFILE ] &nbsp; [ PROJECTS ] &nbsp; [ THE WIRED ]
+### `✧ ABOUT ME`
 
-</div>
+<sub>AN INDIVIDUAL CONNECTED TO THE DIGITAL WORLD</sub>
 
----
+<br>
 
-<div align="center">
+I'm a programming student with an interest in technology, creativity and digital experiences.
 
-### `01 // WHO AM I?`
+Always learning, exploring and experimenting with new ideas.
 
-</div>
+<br>
 
-```text
-USER       : luckivsc
-STATUS     : ONLINE
-LOCATION   : THE WIRED
-INTERESTS  : TECHNOLOGY / PROGRAMMING / DIGITAL WORLD
-```
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=12&duration=4000&pause=1500&color=8585FF&center=true&vCenter=true&width=400&lines=not+everything+is+what+it+seems.;the+world+is+inside+the+network." />
 
-Olá! Sou estudante de programação, interessado em tecnologia,
-desenvolvimento de software e criação de projetos.
+<br>
 
-Gosto de explorar novas tecnologias, aprender linguagens
-e transformar ideias em projetos reais.
+<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10105A,50:3535B8,100:10105A&height=1"/>
 
-> "The world is not what it seems."
+<br>
 
----
+### `✧ DIGITAL ENVIRONMENT`
 
-<div align="center">
+<sub>TOOLS I USE TO CREATE AND EXPLORE</sub>
 
-### `02 // CURRENTLY EXPLORING`
-
-</div>
-
-- Programming and software development
-- Web technologies
-- Creative projects and experimentation
-- Learning new tools and technologies
-
----
-
-<div align="center">
-
-### `03 // TECHNOLOGIES`
-
-</div>
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,vscode&theme=dark" />
 
----
+<br><br>
 
-<div align="center">
+<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10105A,50:3535B8,100:10105A&height=1"/>
 
-### `04 // SELECTED PROJECTS`
+<br>
 
-</div>
+### `✧ ACTIVITY LOG`
 
-<table align="center">
-<tr>
-<td width="50%">
+<br>
 
-### [Luki Browser](https://github.com/luckivsc/luckivsc)
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=luckivsc&bg_color=080817&color=8585FF&line=4545CC&point=FFFFFF&area=true&area_color=252580&hide_border=true&custom_title=Digital%20Footprints"/>
 
-Experimental browser project focused on interface, customization and browsing experience.
+<br>
 
-</td>
-<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=luckivsc&show_icons=true&hide_border=true&bg_color=080817&title_color=8585FF&icon_color=6565DD&text_color=C5C5E8&rank_icon=github"/>
 
-### [PipaLab](https://github.com/luckivsc/kite-hub)
+<br><br>
 
-A project exploring kite building, measurements and wind conditions.
+<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10105A,50:3535B8,100:10105A&height=1"/>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<br>
 
-### [Lucki](https://github.com/luckivsc/lucki)
-
-Personal repository and development experiments.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-### `05 // GITHUB ACTIVITY`
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=luckivsc&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7777FF&icon_color=7777FF&text_color=C9D1D9&rank_icon=github"/>
-
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luckivsc&layout=compact&hide_border=true&bg_color=0D1117&title_color=7777FF&text_color=C9D1D9"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=luckivsc&bg_color=0D1117&color=7777FF&line=5555CC&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-### `06 // CONNECTION ESTABLISHED`
+### `✧ CONNECTION`
 
 <a href="https://github.com/luckivsc">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=7777FF"/>
+<img src="https://img.shields.io/badge/ENTER_THE_WIRED-10105A?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5D5DFF,40:2525B8,75:111B64,100:020617&height=100&section=footer"/>
+<sub>「 NO MATTER WHERE YOU GO, EVERYONE IS CONNECTED. 」</sub>
 
-<sub>WELCOME TO THE WIRED.  //  END OF TRANSMISSION.</sub>
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080820,50:2525A8,100:050510&height=120&section=footer"/>
 
 </div>
-
